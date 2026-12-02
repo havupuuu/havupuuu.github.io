@@ -68,3 +68,7 @@ body {
 #back-link {
     margin-top: 20px;
 }
+
+#nuotio {
+    transform: translateX(10px);
+}
